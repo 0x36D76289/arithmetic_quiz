@@ -42,7 +42,7 @@ def generate_quiz(number: int, min: int, max: int) -> bool:
     else:
         result = N1 * N2
 
-    temp_result = input(f"{N1} {temp_opperator} {N2}\t= ")
+    temp_result = input(f"{N1} {temp_opperator} {N2} = ")
     try :
         int(temp_result)
     except ValueError:
